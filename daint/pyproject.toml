@@ -38,10 +38,12 @@ members = [
     "repos/FAST-PT",
     "repos/UFalcon",
     "repos/nestcorr",
+    "repos/nestconv",
 ]
 
 [tool.uv.sources]
 nestcorr = { workspace = true }
+nestconv = { workspace = true }
 
 [tool.uv]
 no-build-isolation-package = ["torch-harmonics", "cuhpx"]
