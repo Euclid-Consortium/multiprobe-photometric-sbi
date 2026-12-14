@@ -39,11 +39,13 @@ members = [
     "repos/UFalcon",
     "repos/nestcorr",
     "repos/nestconv",
+    "repos/deepsphere-cosmo-pytorch",
 ]
 
 [tool.uv.sources]
 nestcorr = { workspace = true }
 nestconv = { workspace = true }
+deepsphere = { workspace = true }
 
 [tool.uv]
 no-build-isolation-package = ["torch-harmonics", "cuhpx"]
